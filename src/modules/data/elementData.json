@@ -1,0 +1,630 @@
+{
+  "tag": "main",
+  "className": "bg-slate-50 relative text-gray-900 min-h-screen",
+  "children": [
+    {
+      "tag": "header",
+      "className": " z-50 py-4 px-8 bg-white/95 backdrop-blur-md border-b-2 border-teal-600/20 shadow-lg",
+      "children": [
+        {
+          "tag": "div",
+          "className": "max-w-7xl mx-auto flex justify-between items-center",
+          "children": [
+            {
+              "tag": "div",
+              "className": "flex items-center gap-3",
+              "children": [
+                {
+                  "tag": "div",
+                  "className": "w-12 h-12 bg-gradient-to-br from-amber-500 via-yellow-600 to-amber-700 rounded-lg flex items-center justify-center shadow-lg shadow-amber-500/40 border-2 border-amber-400",
+                  "children": [
+                    { "tag": "span", "className": "text-white font-bold text-xl", "text": "ع" }
+                  ]
+                },
+                {
+                  "tag": "h2",
+                  "className": "text-2xl font-bold bg-gradient-to-r from-teal-700 to-teal-900 bg-clip-text text-transparent",
+                  "text": "عالم التراث"
+                }
+              ]
+            },
+            {
+              "tag": "nav",
+              "className": "hidden md:flex gap-8 items-center",
+              "children": [
+                { "tag": "a", "className": "text-gray-700 hover:text-teal-700 transition-colors font-semibold", "text": "الرئيسية" },
+                { "tag": "a", "className": "text-gray-700 hover:text-teal-700 transition-colors font-semibold", "text": "المنتجات" },
+                { "tag": "a", "className": "text-gray-700 hover:text-teal-700 transition-colors font-semibold", "text": "من نحن" },
+                { "tag": "a", "className": "text-gray-700 hover:text-teal-700 transition-colors font-semibold", "text": "اتصل بنا" },
+                {
+                  "tag": "button",
+                  "className": "px-6 py-2.5 bg-gradient-to-r from-teal-600 to-teal-700 text-white font-bold rounded-lg hover:shadow-lg hover:shadow-teal-600/40 transition-all duration-300 hover:scale-105 border border-teal-500",
+                  "text": "تسجيل الدخول"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "tag": "section",
+      "className": "pt-32 pb-24 px-8 bg-gradient-to-br from-teal-50 via-amber-50 to-teal-100 relative overflow-hidden",
+      "children": [
+        { "tag": "div", "className": "absolute top-0 right-0 w-96 h-96 bg-teal-300/20 rounded-full blur-3xl pointer-events-none" },
+        { "tag": "div", "className": "absolute bottom-0 left-0 w-96 h-96 bg-amber-300/20 rounded-full blur-3xl pointer-events-none" },
+        {
+          "tag": "div",
+          "className": "absolute top-10 left-10 w-64 h-64 opacity-10",
+          "children": [
+            { "tag": "div", "className": "w-full h-full bg-[radial-gradient(circle,_transparent_20%,_#0d9488_20%,_#0d9488_40%,_transparent_40%,_transparent_60%,_#0d9488_60%,_#0d9488_80%,_transparent_80%)] bg-[length:30px_30px]" }
+          ]
+        },
+        {
+          "tag": "div",
+          "className": "max-w-7xl mx-auto relative z-10",
+          "children": [
+            {
+              "tag": "div",
+              "className": "text-center",
+              "children": [
+                {
+                  "tag": "div",
+                  "className": "inline-flex items-center gap-3 px-6 py-3 bg-white/80 backdrop-blur-sm border-2 border-amber-400 rounded-full text-base font-bold text-amber-800 mb-8 shadow-xl shadow-amber-500/20",
+                  "children": [
+                    { "tag": "span", "className": "text-2xl", "text": "✨" },
+                    { "tag": "span", "text": "أصالة وتراث في كل قطعة" }
+                  ]
+                },
+                {
+                  "tag": "h1",
+                  "className": "text-7xl font-extrabold mb-8 leading-tight bg-gradient-to-r from-teal-800 via-teal-600 to-amber-700 bg-clip-text text-transparent drop-shadow-sm",
+                  "text": "عالم التراث العربي"
+                },
+                {
+                  "tag": "div",
+                  "className": "flex items-center justify-center gap-4 mb-8",
+                  "children": [
+                    { "tag": "div", "className": "h-1 w-24 bg-gradient-to-r from-transparent via-amber-500 to-amber-500 rounded-full" },
+                    { "tag": "div", "className": "w-3 h-3 bg-amber-500 rounded-full rotate-45 shadow-lg shadow-amber-500/50" },
+                    { "tag": "div", "className": "h-1 w-24 bg-gradient-to-r from-amber-500 via-amber-500 to-transparent rounded-full" }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "className": "text-2xl text-gray-700 max-w-3xl mx-auto mb-12 leading-relaxed font-semibold",
+                  "text": "اكتشف أجمل المنتجات التراثية والحرف اليدوية الأصيلة من قلب الشرق الأوسط"
+                },
+                {
+                  "tag": "div",
+                  "className": "flex flex-wrap gap-6 justify-center mb-12",
+                  "children": [
+                    {
+                      "tag": "button",
+                      "className": "px-10 py-5 bg-gradient-to-r from-teal-600 to-teal-700 text-white font-bold rounded-xl hover:from-teal-700 hover:to-teal-800 transition-all duration-300 shadow-2xl shadow-teal-600/40 hover:shadow-teal-600/60 hover:scale-105 border-2 border-teal-500 text-lg",
+                      "text": "تصفح المنتجات"
+                    },
+                    {
+                      "tag": "button",
+                      "className": "px-10 py-5 bg-white text-teal-700 font-bold rounded-xl border-3 border-teal-600 hover:bg-teal-50 transition-all duration-300 shadow-xl hover:scale-105 text-lg",
+                      "text": "تواصل معنا"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "className": "flex items-center justify-center gap-10 text-base",
+                  "children": [
+                    { "tag": "div", "className": "flex items-center gap-3 text-gray-700", "children": [{ "tag": "span", "className": "text-teal-600 text-2xl font-bold", "text": "✓" }, { "tag": "span", "className": "font-semibold", "text": "منتجات أصلية ١٠٠٪" }] },
+                    { "tag": "div", "className": "w-2 h-2 bg-amber-500 rounded-full" },
+                    { "tag": "div", "className": "flex items-center gap-3 text-gray-700", "children": [{ "tag": "span", "className": "text-teal-600 text-2xl font-bold", "text": "✓" }, { "tag": "span", "className": "font-semibold", "text": "شحن مجاني" }] },
+                    { "tag": "div", "className": "w-2 h-2 bg-amber-500 rounded-full" },
+                    { "tag": "div", "className": "flex items-center gap-3 text-gray-700", "children": [{ "tag": "span", "className": "text-teal-600 text-2xl font-bold", "text": "✓" }, { "tag": "span", "className": "font-semibold", "text": "ضمان الجودة" }] }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "tag": "section",
+      "className": "py-24 px-8 bg-white border-y-4 border-amber-400/30",
+      "children": [
+        {
+          "tag": "div",
+          "className": "max-w-7xl mx-auto",
+          "children": [
+            {
+              "tag": "div",
+              "className": "text-center mb-20",
+              "children": [
+                {
+                  "tag": "div",
+                  "className": "inline-block px-5 py-2 bg-gradient-to-r from-teal-100 to-amber-100 rounded-full mb-4",
+                  "children": [
+                    { "tag": "span", "className": "text-teal-800 font-bold text-sm tracking-wider", "text": "منتجاتنا المميزة" }
+                  ]
+                },
+                {
+                  "tag": "h2",
+                  "className": "text-5xl font-bold mb-6 bg-gradient-to-r from-teal-800 to-amber-700 bg-clip-text text-transparent",
+                  "text": "الأكثر طلباً"
+                },
+                {
+                  "tag": "div",
+                  "className": "flex items-center justify-center gap-3 mb-6",
+                  "children": [
+                    { "tag": "div", "className": "h-1 w-16 bg-amber-500 rounded-full" },
+                    { "tag": "div", "className": "w-2 h-2 bg-teal-600 rounded-full" },
+                    { "tag": "div", "className": "w-2 h-2 bg-amber-500 rounded-full" },
+                    { "tag": "div", "className": "w-2 h-2 bg-teal-600 rounded-full" },
+                    { "tag": "div", "className": "h-1 w-16 bg-amber-500 rounded-full" }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "className": "text-gray-600 text-lg max-w-2xl mx-auto",
+                  "text": "مجموعة مختارة بعناية من أفضل منتجاتنا التراثية"
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "className": "grid grid-cols-1 md:grid-cols-3 gap-10",
+              "children": [
+                {
+                  "tag": "div",
+                  "className": "group bg-gradient-to-br from-white to-teal-50/50 border-3 border-teal-200 rounded-3xl overflow-hidden hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300 hover:-translate-y-3",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "className": "aspect-square bg-gradient-to-br from-teal-100 via-teal-200 to-teal-300 flex items-center justify-center relative overflow-hidden border-b-4 border-amber-400",
+                      "children": [
+                        { "tag": "div", "className": "absolute inset-0 bg-[repeating-linear-gradient(45deg,transparent,transparent_10px,rgba(255,255,255,0.1)_10px,rgba(255,255,255,0.1)_20px)]" },
+                        { "tag": "span", "className": "text-9xl relative z-10", "text": "🏺" },
+                        { "tag": "div", "className": "absolute top-4 right-4 px-4 py-2 bg-gradient-to-r from-amber-500 to-amber-600 text-white text-sm font-bold rounded-full shadow-lg", "text": "جديد" }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "className": "p-8",
+                      "children": [
+                        { "tag": "div", "className": "flex items-center gap-1 mb-3", "children": [{ "tag": "span", "className": "text-amber-500 text-lg", "text": "⭐⭐⭐⭐⭐" }] },
+                        { "tag": "h3", "className": "text-2xl font-bold text-gray-900 mb-3", "text": "فخار تراثي مزخرف" },
+                        { "tag": "p", "className": "text-gray-600 leading-relaxed mb-5", "text": "قطعة فخارية مصنوعة يدوياً بنقوش تراثية أصيلة" },
+                        {
+                          "tag": "div",
+                          "className": "flex items-center justify-between",
+                          "children": [
+                            { "tag": "div", "className": "flex items-baseline gap-2", "children": [{ "tag": "span", "className": "text-3xl font-bold bg-gradient-to-r from-teal-700 to-teal-900 bg-clip-text text-transparent", "text": "٢٥٠" }, { "tag": "span", "className": "text-lg text-gray-600", "text": "ريال" }] },
+                            { "tag": "button", "className": "px-6 py-3 bg-gradient-to-r from-teal-600 to-teal-700 text-white font-bold rounded-xl hover:from-teal-700 hover:to-teal-800 transition-all shadow-lg hover:shadow-xl", "text": "اشتري الآن" }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "className": "group bg-gradient-to-br from-white to-amber-50/50 border-3 border-amber-200 rounded-3xl overflow-hidden hover:shadow-2xl hover:shadow-amber-500/20 transition-all duration-300 hover:-translate-y-3",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "className": "aspect-square bg-gradient-to-br from-amber-100 via-amber-200 to-amber-300 flex items-center justify-center relative overflow-hidden border-b-4 border-teal-500",
+                      "children": [
+                        { "tag": "div", "className": "absolute inset-0 bg-[repeating-linear-gradient(45deg,transparent,transparent_10px,rgba(255,255,255,0.1)_10px,rgba(255,255,255,0.1)_20px)]" },
+                        { "tag": "span", "className": "text-9xl relative z-10", "text": "🕌" },
+                        { "tag": "div", "className": "absolute top-4 right-4 px-4 py-2 bg-gradient-to-r from-red-500 to-red-600 text-white text-sm font-bold rounded-full shadow-lg", "text": "خصم ٣٠٪" }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "className": "p-8",
+                      "children": [
+                        { "tag": "div", "className": "flex items-center gap-1 mb-3", "children": [{ "tag": "span", "className": "text-amber-500 text-lg", "text": "⭐⭐⭐⭐⭐" }] },
+                        { "tag": "h3", "className": "text-2xl font-bold text-gray-900 mb-3", "text": "لوحة خط عربي فاخرة" },
+                        { "tag": "p", "className": "text-gray-600 leading-relaxed mb-5", "text": "لوحة فنية بخط عربي جميل مؤطرة بإطار خشبي منقوش" },
+                        {
+                          "tag": "div",
+                          "className": "flex items-center justify-between",
+                          "children": [
+                            { "tag": "div", "className": "flex flex-col", "children": [{ "tag": "div", "className": "flex items-baseline gap-2", "children": [{ "tag": "span", "className": "text-3xl font-bold bg-gradient-to-r from-amber-700 to-amber-900 bg-clip-text text-transparent", "text": "٣٥٠" }, { "tag": "span", "className": "text-lg text-gray-600", "text": "ريال" }] }, { "tag": "span", "className": "text-sm text-gray-400 line-through", "text": "٥٠٠ ريال" }] },
+                            { "tag": "button", "className": "px-6 py-3 bg-gradient-to-r from-amber-600 to-amber-700 text-white font-bold rounded-xl hover:from-amber-700 hover:to-amber-800 transition-all shadow-lg hover:shadow-xl", "text": "اشتري الآن" }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "className": "group bg-gradient-to-br from-white to-teal-50/50 border-3 border-teal-200 rounded-3xl overflow-hidden hover:shadow-2xl hover:shadow-teal-500/20 transition-all duration-300 hover:-translate-y-3",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "className": "aspect-square bg-gradient-to-br from-teal-100 via-amber-100 to-teal-200 flex items-center justify-center relative overflow-hidden border-b-4 border-amber-400",
+                      "children": [
+                        { "tag": "div", "className": "absolute inset-0 bg-[repeating-linear-gradient(45deg,transparent,transparent_10px,rgba(255,255,255,0.1)_10px,rgba(255,255,255,0.1)_20px)]" },
+                        { "tag": "span", "className": "text-9xl relative z-10", "text": "🧿" },
+                        { "tag": "div", "className": "absolute top-4 right-4 px-4 py-2 bg-gradient-to-r from-teal-600 to-teal-700 text-white text-sm font-bold rounded-full shadow-lg", "text": "الأكثر مبيعاً" }
+                      ]
+                    },
+                    {
+                      "tag": "div",
+                      "className": "p-8",
+                      "children": [
+                        { "tag": "div", "className": "flex items-center gap-1 mb-3", "children": [{ "tag": "span", "className": "text-amber-500 text-lg", "text": "⭐⭐⭐⭐⭐" }] },
+                        { "tag": "h3", "className": "text-2xl font-bold text-gray-900 mb-3", "text": "زخارف إسلامية حائطية" },
+                        { "tag": "p", "className": "text-gray-600 leading-relaxed mb-5", "text": "زخارف هندسية إسلامية مصنوعة من النحاس المطلي بالذهب" },
+                        {
+                          "tag": "div",
+                          "className": "flex items-center justify-between",
+                          "children": [
+                            { "tag": "div", "className": "flex items-baseline gap-2", "children": [{ "tag": "span", "className": "text-3xl font-bold bg-gradient-to-r from-teal-700 to-amber-700 bg-clip-text text-transparent", "text": "٤٥٠" }, { "tag": "span", "className": "text-lg text-gray-600", "text": "ريال" }] },
+                            { "tag": "button", "className": "px-6 py-3 bg-gradient-to-r from-teal-600 to-amber-600 text-white font-bold rounded-xl hover:from-teal-700 hover:to-amber-700 transition-all shadow-lg hover:shadow-xl", "text": "اشتري الآن" }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "tag": "section",
+      "className": "py-24 px-8 bg-gradient-to-br from-teal-700 via-teal-800 to-teal-900 text-white relative overflow-hidden",
+      "children": [
+        { "tag": "div", "className": "absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNjAiIGhlaWdodD0iNjAiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PGRlZnM+PHBhdHRlcm4gaWQ9ImdyaWQiIHdpZHRoPSI2MCIgaGVpZ2h0PSI2MCIgcGF0dGVyblVuaXRzPSJ1c2VyU3BhY2VPblVzZSI+PHBhdGggZD0iTSAxMCAwIEwgMCAwIDAgMTAiIGZpbGw9Im5vbmUiIHN0cm9rZT0id2hpdGUiIHN0cm9rZS1vcGFjaXR5PSIwLjA1IiBzdHJva2Utd2lkdGg9IjEiLz48L3BhdHRlcm4+PC9kZWZzPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbGw9InVybCgjZ3JpZCkiLz48L3N2Zz4=')] opacity-20 pointer-events-none" },
+        { "tag": "div", "className": "absolute top-10 right-10 w-96 h-96 bg-amber-500/10 rounded-full blur-3xl" },
+        { "tag": "div", "className": "absolute bottom-10 left-10 w-96 h-96 bg-teal-400/10 rounded-full blur-3xl" },
+        {
+          "tag": "div",
+          "className": "max-w-7xl mx-auto relative z-10",
+          "children": [
+            {
+              "tag": "div",
+              "className": "text-center mb-20",
+              "children": [
+                {
+                  "tag": "h2",
+                  "className": "text-5xl font-bold mb-6 text-white",
+                  "text": "لماذا نحن الأفضل؟"
+                },
+                {
+                  "tag": "div",
+                  "className": "flex items-center justify-center gap-3 mb-6",
+                  "children": [
+                    { "tag": "div", "className": "h-1 w-20 bg-amber-400 rounded-full" },
+                    { "tag": "div", "className": "w-3 h-3 bg-amber-400 rounded-full rotate-45" },
+                    { "tag": "div", "className": "h-1 w-20 bg-amber-400 rounded-full" }
+                  ]
+                },
+                {
+                  "tag": "p",
+                  "className": "text-teal-100 text-lg max-w-2xl mx-auto",
+                  "text": "نقدم لكم أفضل المنتجات التراثية بجودة عالية وأسعار منافسة"
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "className": "grid grid-cols-1 md:grid-cols-4 gap-8",
+              "children": [
+                {
+                  "tag": "div",
+                  "className": "text-center",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "className": "w-24 h-24 bg-gradient-to-br from-amber-400 to-amber-600 rounded-2xl flex items-center justify-center text-5xl mx-auto mb-6 shadow-2xl shadow-amber-500/40 border-4 border-amber-300",
+                      "text": "🏆"
+                    },
+                    {
+                      "tag": "h3",
+                      "className": "text-2xl font-bold mb-3 text-amber-300",
+                      "text": "جودة مضمونة"
+                    },
+                    {
+                      "tag": "p",
+                      "className": "text-teal-100 leading-relaxed",
+                      "text": "جميع منتجاتنا مصنوعة يدوياً بعناية فائقة"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "className": "text-center",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "className": "w-24 h-24 bg-gradient-to-br from-amber-400 to-amber-600 rounded-2xl flex items-center justify-center text-5xl mx-auto mb-6 shadow-2xl shadow-amber-500/40 border-4 border-amber-300",
+                      "text": "🚚"
+                    },
+                    {
+                      "tag": "h3",
+                      "className": "text-2xl font-bold mb-3 text-amber-300",
+                      "text": "شحن سريع"
+                    },
+                    {
+                      "tag": "p",
+                      "className": "text-teal-100 leading-relaxed",
+                      "text": "توصيل لجميع أنحاء المملكة والدول المجاورة"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "className": "text-center",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "className": "w-24 h-24 bg-gradient-to-br from-amber-400 to-amber-600 rounded-2xl flex items-center justify-center text-5xl mx-auto mb-6 shadow-2xl shadow-amber-500/40 border-4 border-amber-300",
+                      "text": "💎"
+                    },
+                    {
+                      "tag": "h3",
+                      "className": "text-2xl font-bold mb-3 text-amber-300",
+                      "text": "أسعار تنافسية"
+                    },
+                    {
+                      "tag": "p",
+                      "className": "text-teal-100 leading-relaxed",
+                      "text": "أفضل الأسعار مع عروض خاصة طوال العام"
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "className": "text-center",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "className": "w-24 h-24 bg-gradient-to-br from-amber-400 to-amber-600 rounded-2xl flex items-center justify-center text-5xl mx-auto mb-6 shadow-2xl shadow-amber-500/40 border-4 border-amber-300",
+                      "text": "🛡️"
+                    },
+                    {
+                      "tag": "h3",
+                      "className": "text-2xl font-bold mb-3 text-amber-300",
+                      "text": "ضمان شامل"
+                    },
+                    {
+                      "tag": "p",
+                      "className": "text-teal-100 leading-relaxed",
+                      "text": "ضمان استرجاع المبلغ خلال ٣٠ يوماً"
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "tag": "section",
+      "className": "py-24 px-8 bg-gradient-to-br from-amber-500 via-amber-600 to-amber-700 text-white relative overflow-hidden",
+      "children": [
+        { "tag": "div", "className": "absolute inset-0 opacity-10", "children": [{ "tag": "div", "className": "w-full h-full bg-[repeating-linear-gradient(90deg,transparent,transparent_50px,rgba(255,255,255,0.3)_50px,rgba(255,255,255,0.3)_52px)]" }] },
+        {
+          "tag": "div",
+          "className": "max-w-5xl mx-auto text-center relative z-10",
+          "children": [
+            {
+              "tag": "div",
+              "className": "mb-8",
+              "children": [
+                { "tag": "span", "className": "text-7xl mb-6 block", "text": "🎁" }
+              ]
+            },
+            {
+              "tag": "h2",
+              "className": "text-6xl font-bold mb-6",
+              "text": "عرض خاص لفترة محدودة!"
+            },
+            {
+              "tag": "div",
+              "className": "flex items-center justify-center gap-3 mb-8",
+              "children": [
+                { "tag": "div", "className": "h-1 w-24 bg-white rounded-full" },
+                { "tag": "div", "className": "w-3 h-3 bg-white rounded-full" },
+                { "tag": "div", "className": "h-1 w-24 bg-white rounded-full" }
+              ]
+            },
+            {
+              "tag": "p",
+              "className": "text-2xl text-amber-50 mb-10 max-w-2xl mx-auto leading-relaxed",
+              "text": "احصل على خصم ٥٠٪ على جميع المنتجات التراثية + شحن مجاني"
+            },
+            {
+              "tag": "div",
+              "className": "flex items-center justify-center gap-6 mb-12",
+              "children": [
+                {
+                  "tag": "div",
+                  "className": "bg-white/20 backdrop-blur-sm rounded-2xl p-8 min-w-[120px] border-2 border-white/30",
+                  "children": [
+                    { "tag": "div", "className": "text-5xl font-bold", "text": "٠٨" },
+                    { "tag": "div", "className": "text-base text-amber-100 mt-2", "text": "ساعات" }
+                  ]
+                },
+                { "tag": "span", "className": "text-4xl font-bold", "text": ":" },
+                {
+                  "tag": "div",
+                  "className": "bg-white/20 backdrop-blur-sm rounded-2xl p-8 min-w-[120px] border-2 border-white/30",
+                  "children": [
+                    { "tag": "div", "className": "text-5xl font-bold", "text": "٣٥" },
+                    { "tag": "div", "className": "text-base text-amber-100 mt-2", "text": "دقيقة" }
+                  ]
+                },
+                { "tag": "span", "className": "text-4xl font-bold", "text": ":" },
+                {
+                  "tag": "div",
+                  "className": "bg-white/20 backdrop-blur-sm rounded-2xl p-8 min-w-[120px] border-2 border-white/30",
+                  "children": [
+                    { "tag": "div", "className": "text-5xl font-bold", "text": "١٨" },
+                    { "tag": "div", "className": "text-base text-amber-100 mt-2", "text": "ثانية" }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "button",
+              "className": "px-14 py-6 bg-white text-amber-700 font-bold rounded-2xl hover:bg-amber-50 transition-all duration-300 shadow-2xl hover:shadow-white/40 hover:scale-110 text-xl border-4 border-amber-400",
+              "text": "احصل على الخصم الآن"
+            }
+          ]
+        }
+      ]
+    },
+
+    {
+      "tag": "footer",
+      "className": "py-16 px-8 bg-gradient-to-br from-teal-900 via-teal-950 to-gray-900 text-teal-100 border-t-4 border-amber-500",
+      "children": [
+        {
+          "tag": "div",
+          "className": "max-w-7xl mx-auto",
+          "children": [
+            {
+              "tag": "div",
+              "className": "grid grid-cols-1 md:grid-cols-4 gap-12 mb-12",
+              "children": [
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "div",
+                      "className": "flex items-center gap-3 mb-5",
+                      "children": [
+                        {
+                          "tag": "div",
+                          "className": "w-12 h-12 bg-gradient-to-br from-amber-500 via-yellow-600 to-amber-700 rounded-lg flex items-center justify-center shadow-lg border-2 border-amber-400",
+                          "children": [
+                            { "tag": "span", "className": "text-white font-bold text-xl", "text": "ع" }
+                          ]
+                        },
+                        {
+                          "tag": "span",
+                          "className": "text-2xl font-bold text-amber-300",
+                          "text": "عالم التراث"
+                        }
+                      ]
+                    },
+                    {
+                      "tag": "p",
+                      "className": "text-sm leading-relaxed mb-6 text-teal-200",
+                      "text": "وجهتك الأولى للمنتجات التراثية الأصيلة من قلب الشرق الأوسط"
+                    },
+                    {
+                      "tag": "div",
+                      "className": "flex gap-3",
+                      "children": [
+                        { "tag": "a", "className": "w-11 h-11 bg-teal-800 hover:bg-amber-600 rounded-lg flex items-center justify-center transition-colors border border-teal-700 text-base", "text": "ف" },
+                        { "tag": "a", "className": "w-11 h-11 bg-teal-800 hover:bg-amber-600 rounded-lg flex items-center justify-center transition-colors border border-teal-700 text-base", "text": "ت" },
+                        { "tag": "a", "className": "w-11 h-11 bg-teal-800 hover:bg-amber-600 rounded-lg flex items-center justify-center transition-colors border border-teal-700 text-base", "text": "ي" },
+                        { "tag": "a", "className": "w-11 h-11 bg-teal-800 hover:bg-amber-600 rounded-lg flex items-center justify-center transition-colors border border-teal-700 text-base", "text": "و" }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "className": "text-amber-300 font-bold mb-5 text-base",
+                      "text": "روابط سريعة"
+                    },
+                    {
+                      "tag": "div",
+                      "className": "flex flex-col gap-3",
+                      "children": [
+                        { "tag": "a", "className": "hover:text-amber-400 transition-colors text-sm text-teal-200", "text": "المنتجات" },
+                        { "tag": "a", "className": "hover:text-amber-400 transition-colors text-sm text-teal-200", "text": "العروض الخاصة" },
+                        { "tag": "a", "className": "hover:text-amber-400 transition-colors text-sm text-teal-200", "text": "المدونة" },
+                        { "tag": "a", "className": "hover:text-amber-400 transition-colors text-sm text-teal-200", "text": "من نحن" }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "className": "text-amber-300 font-bold mb-5 text-base",
+                      "text": "خدمة العملاء"
+                    },
+                    {
+                      "tag": "div",
+                      "className": "flex flex-col gap-3",
+                      "children": [
+                        { "tag": "a", "className": "hover:text-amber-400 transition-colors text-sm text-teal-200", "text": "اتصل بنا" },
+                        { "tag": "a", "className": "hover:text-amber-400 transition-colors text-sm text-teal-200", "text": "الشحن والتوصيل" },
+                        { "tag": "a", "className": "hover:text-amber-400 transition-colors text-sm text-teal-200", "text": "سياسة الإرجاع" },
+                        { "tag": "a", "className": "hover:text-amber-400 transition-colors text-sm text-teal-200", "text": "الأسئلة الشائعة" }
+                      ]
+                    }
+                  ]
+                },
+                {
+                  "tag": "div",
+                  "children": [
+                    {
+                      "tag": "h4",
+                      "className": "text-amber-300 font-bold mb-5 text-base",
+                      "text": "اشترك في النشرة"
+                    },
+                    {
+                      "tag": "p",
+                      "className": "text-sm mb-4 text-teal-200",
+                      "text": "احصل على آخر العروض والتحديثات"
+                    },
+                    {
+                      "tag": "div",
+                      "className": "flex gap-2",
+                      "children": [
+                        { "tag": "div", "type": "email", "placeholder": "بريدك الإلكتروني", "className": "flex-1 px-4 py-3 bg-teal-800 border-2 border-teal-700 rounded-lg text-white text-sm focus:outline-none focus:border-amber-500" },
+                        { "tag": "button", "className": "px-5 py-3 bg-gradient-to-r from-amber-600 to-amber-700 text-white font-bold rounded-lg hover:from-amber-700 hover:to-amber-800 transition-all shadow-lg border border-amber-500", "text": "←" }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "tag": "div",
+              "className": "pt-8 border-t-2 border-teal-800 flex flex-col md:flex-row justify-between items-center gap-4 text-sm",
+              "children": [
+                {
+                  "tag": "p",
+                  "className": "text-teal-300",
+                  "text": "© ٢٠٢٤ عالم التراث. جميع الحقوق محفوظة."
+                },
+                {
+                  "tag": "div",
+                  "className": "flex gap-6 text-teal-300",
+                  "children": [
+                    { "tag": "a", "className": "hover:text-amber-400 transition-colors", "text": "سياسة الخصوصية" },
+                    { "tag": "a", "className": "hover:text-amber-400 transition-colors", "text": "الشروط والأحكام" },
+                    { "tag": "a", "className": "hover:text-amber-400 transition-colors", "text": "سياسة الكوكيز" }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
